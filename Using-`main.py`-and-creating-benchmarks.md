@@ -2,9 +2,13 @@ In this section I am going to explain how you can run tests, plot the results an
 
 ### Running a benchmark test
 In order to run a benchmark test you may use
+
 `python main.py --tests --outdir dir`
+
 or
+
 `python main.py --tests --outdir dir --device_data`
+
 `dir` refers to the folder you want the benchmark results to be saved. Several plots will be created, e.g.
 `elements_0_Speedup_test_device_data.png`. The first part refers to the x-axis of the plots which can be the number of bins or the number of elements. In this example the x-axis is the number of elements and each plot has a fixed number of bins. There are four plots in each image with single precision on the left side and double precision on the right side. `device_data` indicates that allocated data on the GPU has been used.
 ![Example with an i5 2400k and a GTX 960](https://github.com/PolygonAndPixel/histogramming/blob/master/runtime/1_Speedup_test_device_data_i5_2400k_GTX960.png?raw=true)
@@ -36,7 +40,9 @@ You have the following options:
  * `--test`: Make a test with all versions and create plots in the directory given with `--outdir`
 
 For example you may use
+
 `python main.py -d 100000 -b 5 --dimension 3 --use_irregular_edges --outdir plots --GPU_shared`
+
 This command is going to create something like the following histogram:
 ![Example histogram](https://github.com/PolygonAndPixel/histogramming/blob/master/plots/GPU%20shared%20memory,%20double.png?raw=true)
 This histogram should have 5 bins in each dimension but by using `--use_irregular_edges` we get a randomized number of bins with 5 bins as mean (e.g. in z-dimension we have 7 bins and in x- and y-dimension there are 4 bins). In total there are 4 x 4 x 7 = 112 bins. We used 1e5 events where each event has 3 dimensions (therefore 3 x 1e5 doubles are sent to the GPU).
