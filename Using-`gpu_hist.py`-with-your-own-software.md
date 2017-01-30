@@ -5,7 +5,7 @@ You need to instantiate `gpu_hist` once by using:
 
 `gpu_hist` uses `np.float64` by default but you can change the precision of your events by using
 
-`histogrammer = gpu_hist.GPUHist(np.float32)'
+`histogrammer = gpu_hist.GPUHist(np.float32)`
 
 After that you can get your histogram with (please note that I used the description of [`numpy.histogramdd`](https://docs.scipy.org/doc/numpy/reference/generated/numpy.histogramdd.html) for some parameters):
 
