@@ -27,4 +27,22 @@ where `d_max` and `d_min` are in global memory, `d` is the dimension we are curr
 
 ![Block wise reduction](https://github.com/PolygonAndPixel/histogramming/blob/master/plots/Block%20reduction.png?raw=true)   
 
-The blue arrows indicate that more events than threads are stored in global memory hence the additional copy to block 0.
+The blue arrows indicate that more events than threads are stored in global memory hence the additional copy to block 0.   
+
+### Using atomic max and atomic min operations
+CUDA does not provide an atomic max or atomic min operation for floats and doubles (see [CUDA Toolkit Documentation](https://docs.nvidia.com/cuda/cuda-c-programming-guide/#atomicmax)) but we can perform any kind of atomic operation with **compare and swap** (short: CAS):  
+```C++
+__device__ fType atomicMaxfType(fType *address, fType val)
+{
+    changeType* address_as_ull = (changeType*) address;
+    changeType old = *address_as_ull, assumed;
+    while(val > __change_as_fType(old))
+    {
+         assumed = old;
+         old = atomicCAS(address_as_ull, assumed, __fType_as_change(val));
+    }
+    return __change_as_fType(old);
+}
+```
+We use **fType** and **changeType** since we do not know if we are using floats or doubles. **Double** can be casted to **unsigned long long** and **float** can be casted to **int** (and the other way round. If you try to cast **unsigned long long** to **float** you get messy results). 
+We use `atomicCAS` to compare the value at the destination with what we assume to be there. If another thread writes a new value in the meantime we get the new value at the destination and we try to write there again if the new value is still smaller than the value we want to write. 
