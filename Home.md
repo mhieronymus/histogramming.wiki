@@ -1,0 +1,11 @@
+### Welcome
+This wiki shall provide some basic introductions to the software, give you an overview on the performance and explain the algorithm behind this histogramming tool.
+
+### Table of Contents
+ * Installation guide
+ * User guide
+   * Using `main.py` and creating benchmarks
+   * Using `gpu_hist.py` with your own software
+ * Performance CPU vs GPU (global memory) vs GPU (shared memory)
+ * The reduction algorithm
+ * Histogram on a GPU
