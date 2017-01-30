@@ -13,7 +13,7 @@ After that you can get your histogram with (please note that I used the descript
 *weights=None*, *dimensions=1*, *number_of_events=0* **)**
 ####Parameters:
 **n_events**: *array, cuda.DeviceAllocation*  
-The events to be histogrammed. It must be an (N,D) array with N elements and D dimensions. 
+The events to be histogrammed. It must be an (N,D) array with N elements and D dimensions or a device array with N x D entries in the desired precision (double or float).
 
 **shared**: *bool, optional*  
 If False, global memory will be used for computing the histogram. This should be done for debug purpose or if you want to compare the speed between the global and shared memory approach.
