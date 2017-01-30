@@ -3,8 +3,8 @@ This wiki shall provide some basic introductions to the software, give you an ov
 
 ### Table of Contents
  * [Installation guide](https://github.com/PolygonAndPixel/histogramming/wiki/Installation-guide)
- * User guide
-   * Using `main.py` and creating benchmarks
+ * **User guide**
+   * [Using `main.py` and creating benchmarks](https://github.com/PolygonAndPixel/histogramming/wiki/Using-%60main.py%60-and-creating-benchmarks)
    * Using `gpu_hist.py` with your own software
  * Performance CPU vs GPU (global memory) vs GPU (shared memory)
  * The reduction algorithm
