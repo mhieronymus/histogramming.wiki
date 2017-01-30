@@ -2,7 +2,7 @@
 This wiki shall provide some basic introductions to the software, give you an overview on the performance and explain the algorithm behind this histogramming tool.
 
 ### Table of Contents
- * Installation guide
+ * [Installation guide](https://github.com/PolygonAndPixel/histogramming/wiki/Installation-guide)
  * User guide
    * Using `main.py` and creating benchmarks
    * Using `gpu_hist.py` with your own software
