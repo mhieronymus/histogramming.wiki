@@ -12,7 +12,7 @@ After that you can get your histogram with (please note that I used the descript
 **gpu_hist.get_hist(** *sample*, *shared=True*, *bins=10*, *normed=False*,
 *weights=None*, *dimensions=1*, *number_of_events=0* **)**
 ####Parameters:
-**n_events**: *array, cuda.DeviceAllocation*  
+**sample**: *array, cuda.DeviceAllocation*  
 The events to be histogrammed. It must be an (N,D) array with N elements and D dimensions or a device array with N x D entries in the desired precision (double or float).
 
 **shared**: *bool, optional*  
