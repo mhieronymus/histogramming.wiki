@@ -1,4 +1,5 @@
-Here there are some timings which are done with an i5 2400k and a GTX 960 compared to `histogramdd` of `numpy`. If you would like to create some tests by yourself please visit [this page](https://github.com/PolygonAndPixel/histogramming/wiki/Using-%60main.py%60-and-creating-benchmarks).
+Here there are some timings which are done with an i5 2400k and a GTX 960 compared to `histogramdd` of `numpy`. If you would like to create some tests by yourself please visit [this page](https://github.com/PolygonAndPixel/histogramming/wiki/Using-%60main.py%60-and-creating-benchmarks).   
+All images and some more can be found [here](https://github.com/PolygonAndPixel/histogramming/tree/master/runtime).
 
 ### Single precision vs Double precision   
 ![1D with 10 bins](https://github.com/PolygonAndPixel/histogramming/blob/master/runtime/n_dims_1_n_bins_10_Speedup_test_.png)   
