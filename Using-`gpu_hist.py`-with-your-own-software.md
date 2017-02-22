@@ -34,7 +34,7 @@ An array of values *w_i* for each sample *(x_i, y_i, z_i, ...)*. Weights are nor
 **dimensions**: *int, required if events are cuda.DeviceAllocation*  
 Give the number of dimensions for your events.
 
-**number_of_events**, *int, required if events are cuda.DeviceAllocation*  
+**number_of_events**, *int, required if events are cuda.DeviceAllocation or list of cuda.DeviceAllocation*  
 Give the number of events for your device_array.
 
 ####Returns:
