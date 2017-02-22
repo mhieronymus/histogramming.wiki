@@ -29,8 +29,7 @@ If False, returns the number of samples in each bin. If True, return the bin den
 This is not implemented yet!
 
 **weights**: *(N,) array, optional*  
-An array of values *w_i* for each sample *(x_i, y_i, z_i, ...)*. Weights are normalized to 1 if normed is True. If normed is False, the values of the returned histogram are equal to the sum of the weights belonging to the samples falling into each bin.
-This is not implemented yet!
+An array of values *w_i* for each sample *(x_i, y_i, z_i, ...)*. Weights are normalized to 1 if normed is True (not implemented yet). If normed is False, the values of the returned histogram are equal to the sum of the weights belonging to the samples falling into each bin.   
 
 **dimensions**: *int, required if events are cuda.DeviceAllocation*  
 Give the number of dimensions for your events.
