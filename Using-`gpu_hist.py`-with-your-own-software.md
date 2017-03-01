@@ -41,6 +41,6 @@ Give the number of events for your device_array.
 **hist**: *ndarray*  
 The multidimensional histogram of the events. Click [here](https://github.com/PolygonAndPixel/histogramming/wiki/Using-%60main.py%60-and-creating-benchmarks) to see an example.
 
-**edges**: *list*
+**edges**: *list*    
 A list of D arrays describing the bin edges for each dimension.
 
