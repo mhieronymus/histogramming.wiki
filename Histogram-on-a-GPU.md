@@ -14,7 +14,7 @@ If no edges are given:
 We calculate the bin width in each dimension and the current bin in this dimension is given by `(event-min)/bin_width` thus avoiding a search for the correct bin.  
 If edges are given:  
 We loop over the edges in the current dimension and increment the current bin as long as the event is bigger than the right edge and as long as the current bin is smaller than the total number of bins available. This could be enhanced by using a binary search instead of a linear search for the right bin in future implementations.  
-The current implementation does not use overflowing or underflowing events. Those events are put to the last or first bin in the current dimension.   
+Overflowing and underflowing events are discarded.
 
 ### Creating local histograms using shared memory
 This algorithm works just like the one above but the local histograms are saved in shared memory. In addition to that we need a `__syncthreads()` right after creating local histograms and before every thread copies one bin (or more if there are more bins than threads in a block) of the shared histogram to global memory.
