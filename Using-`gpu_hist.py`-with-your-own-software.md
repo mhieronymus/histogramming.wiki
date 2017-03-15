@@ -10,7 +10,7 @@ You need to instantiate `gpu_hist` once by using:
 After that you can get your histogram with (please note that I used the description of [`numpy.histogramdd`](https://docs.scipy.org/doc/numpy/reference/generated/numpy.histogramdd.html) for some parameters):
 
 **gpu_hist.get_hist(** *sample*, *shared=True*, *bins=10*, *normed=False*,
-*weights=None*, *dimensions=1*, *number_of_events=0* **)**
+*weights=None*, *dimensions=1*, *number_of_events=0* **)**    
 ####Parameters:
 **sample**: *array or cuda.DeviceAllocation or list of cuda.DeviceAllocation*  
 The events to be histogrammed. It must be an (N,D) array with N elements and D dimensions or a device array with N x D entries in the desired precision (double or float). A (D) list of (N) device arrays where each array holds one dimension works for 3 or less dimensions. The latter should be faster than the other inputs.
