@@ -19,7 +19,7 @@ The events to be histogrammed. It must be an (N,D) array with N elements and D d
 If False, global memory will be used for computing the histogram. This should be done for debug purpose or if you want to compare the speed between the global and shared memory approach.
 
 **bins**: *array or list of arrays or list or int, optional*  
- * An of arrays describing the bin edges along each dimension
+ * An array of arrays describing the bin edges along each dimension
  * A list of arrays describing the bin edges along each dimension
  * A list describing the number of bins for each dimension
  * The number of bins for all dimensions
